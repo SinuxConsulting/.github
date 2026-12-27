@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs>
+  <linearGradient id="mod-shieldbot-g" gradientUnits="userSpaceOnUse" x1="140" y1="80" x2="372" y2="440">
+    <stop offset="0" stop-color="#D9F99D"/><stop offset="0.5" stop-color="#A1E635"/><stop offset="1" stop-color="#65A30D"/>
+  </linearGradient>
+  <linearGradient id="mod-shieldbot-gdeep" gradientUnits="userSpaceOnUse" x1="140" y1="200" x2="372" y2="460">
+    <stop offset="0" stop-color="#A1E635"/><stop offset="1" stop-color="#4D7C0F"/>
+  </linearGradient>
+  <linearGradient id="mod-shieldbot-area" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#A1E635" stop-opacity="0.45"/><stop offset="1" stop-color="#A1E635" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="mod-shieldbot-hfade" gradientUnits="userSpaceOnUse" x1="104" y1="0" x2="350" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/><stop offset="0.7" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="mod-shieldbot-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="url(#mod-shieldbot-hfade)"/></mask>
+  <radialGradient id="mod-shieldbot-dark" cx="0.3" cy="0.2" r="1">
+    <stop offset="0" stop-color="#141B24"/><stop offset="0.7" stop-color="#0A0D14"/>
+  </radialGradient>
+  <filter id="mod-shieldbot-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="mod-shieldbot-glowS" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="mod-shieldbot-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/></filter><clipPath id="mod-shieldbot-round"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#mod-shieldbot-round)"><rect width="512" height="512" fill="url(#mod-shieldbot-dark)"/><g transform="translate(256 270) scale(0.94) translate(-256 -256)">
+      <g filter="url(#mod-shieldbot-glow)" opacity="0.45"><path d="M 256 108 L 392 154.48000000000002 L 392 267.36 C 392 357 315.84000000000003 406.8 256 440 C 196.16 406.8 120 357 120 267.36 L 120 154.48000000000002 Z" fill="url(#mod-shieldbot-g)" stroke="url(#mod-shieldbot-g)" stroke-width="16" stroke-linejoin="round"/></g>
+      <line x1="256" y1="110" x2="256" y2="70" stroke="#A1E635" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="256" cy="60" r="17" fill="#D9F99D"/>
+      <path d="M 256 108 L 392 154.48000000000002 L 392 267.36 C 392 357 315.84000000000003 406.8 256 440 C 196.16 406.8 120 357 120 267.36 L 120 154.48000000000002 Z" fill="url(#mod-shieldbot-g)" stroke="url(#mod-shieldbot-g)" stroke-width="16" stroke-linejoin="round"/>
+      <rect x="160" y="200" width="192" height="96" rx="48" fill="#1A2E05"/>
+      
+  <g filter="url(#mod-shieldbot-glowS)" opacity="0.9"><circle cx="214" cy="248" r="20" fill="#D9F99D"/><circle cx="298" cy="248" r="20" fill="#D9F99D"/></g>
+  <circle cx="214" cy="248" r="18" fill="#F7FEE7"/><circle cx="298" cy="248" r="18" fill="#F7FEE7"/>
+      <path d="M 222 340 Q 256 360 290 340" fill="none" stroke="#1A2E05" stroke-width="12" stroke-linecap="round" opacity="0.55"/></g></g></svg>

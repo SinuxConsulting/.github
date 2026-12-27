@@ -1,0 +1,53 @@
+{
+  "status": "MALAYSIA AND THE US",
+  "headline": ["End-to-end", "technology partner."],
+  "sub": "From subscription websites to full-scale platform builds.",
+  "site": "https://www.sinuxgroup.com/consulting",
+  "intro": "**Sinux Consulting** builds websites, platforms and AI products for businesses in Malaysia and the US.",
+  "links": [
+    ["sinuxgroup.com", "https://www.sinuxgroup.com/consulting"],
+    ["LinkedIn", "https://www.linkedin.com/company/sinuxgroup/"],
+    ["Instagram", "https://www.instagram.com/sinuxconsulting/"],
+    ["info@sinuxgroup.com", "mailto:info@sinuxgroup.com"]
+  ],
+  "products_head": ["Three products,", "built and run by us."],
+  "products_sub": "All three live inside Discord communities and are managed from the web.",
+  "products": [
+    {
+      "key": "sinuxmod",
+      "name": "SinuxMod",
+      "kind": "Support and anti-spam",
+      "url": "https://www.sinuxgroup.com/sinuxmod",
+      "steps": ["A member opens a ticket", "Your knowledge base answers", "Closed, or passed to a mod"],
+      "blurb": "Answers a Discord community's support tickets from its own knowledge base, and clears scams and promo bots out of its channels."
+    },
+    {
+      "key": "relay",
+      "name": "Sinux Relay",
+      "kind": "White-label alerts",
+      "url": "https://www.sinuxgroup.com/sinuxrelay",
+      "steps": ["Post a trade call once", "It takes on your branding", "It lands in every server"],
+      "blurb": "Sends a trade call to every server a community runs, under its own brand. A second bot, Relay Engage, welcomes new members by DM."
+    },
+    {
+      "key": "signals",
+      "name": "Sinux Signals",
+      "kind": "Trade call tracking",
+      "url": "https://www.sinuxgroup.com/sinuxsignals",
+      "steps": ["An analyst posts a call", "AI reads and logs it", "Tracked to the exit"],
+      "blurb": "Reads the trade calls analysts post in Discord and turns them into a live dashboard under the community's own brand. Information, not financial advice."
+    }
+  ],
+  "sites_head": ["Sites we've built,", "from dentists to dirt bikes."],
+  "sites": [
+    {"name": "RFRM House", "what": "Reformer studio", "where": "Shakopee, Minnesota", "color": "#d9ccb7", "url": "https://www.rfrmhouse.com", "image": "rfrm-house.jpg"},
+    {"name": "The Velvet Den", "what": "Trading community", "where": "On Discord", "color": "#C9A227", "url": "https://www.thevelvetden.com", "image": "the-velvet-den.jpg"},
+    {"name": "Smilegram Dental", "what": "Dental clinic", "where": "Petaling Jaya, Malaysia", "color": "#1a9c8c", "url": "https://smilegramdental.com", "image": "smilegram-dental.jpg"},
+    {"name": "Optionality", "what": "Options community", "where": "On Discord", "color": "#c6ff00", "url": "https://0ptionality.com", "image": "optionality.jpg"},
+    {"name": "Market Magicians", "what": "Options community", "where": "On Discord", "color": "#d3af37", "url": "https://www.marketmagicians.com", "image": "market-magicians.jpg"},
+    {"name": "Happy Clean Lawnscapes", "what": "Landscaper", "where": "Buckeye, Arizona", "color": "#4f9e4f", "url": "https://happycleanlawnscapes.com", "image": "happy-clean-lawnscapes.jpg"},
+    {"name": "Affordable Powersports", "what": "Powersports dealer", "where": "Avondale, Arizona", "color": "#33a4f4", "url": "https://affordable-powersports.vercel.app"},
+    {"name": "Dulu Dulu KL", "what": "Café", "where": "Petaling Jaya, Malaysia", "color": "#c0622c", "url": "https://dulu-dulu-kl.vercel.app"}
+  ],
+  "closing": "Our code is private. Our founder's open projects are at [github.com/MrSinux](https://github.com/MrSinux)."
+}
